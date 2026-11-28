@@ -5,8 +5,8 @@ import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 
 export const metadata: Metadata = {
-  title: 'Contact — SpinWheel',
-  description: 'Get in touch with the SpinWheel team for feedback or support.',
+  title: 'Contact — Wheeltara',
+  description: 'Get in touch with the Wheeltara team for feedback or support.',
 };
 
 export default async function ContactPage({

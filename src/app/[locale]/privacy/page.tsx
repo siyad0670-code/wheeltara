@@ -5,8 +5,8 @@ import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy — SpinWheel',
-  description: 'Privacy Policy for SpinWheel random name and decision picker.',
+  title: 'Privacy Policy — WheelTara',
+  description: 'Privacy Policy for WheelTara random name and decision picker.',
 };
 
 export default async function PrivacyPage({
@@ -26,7 +26,7 @@ export default async function PrivacyPage({
 
         <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-700">
           <p>
-            <strong>1. 100% Client-Side Processing:</strong> SpinWheel operates entirely inside your
+            <strong>1. 100% Client-Side Processing:</strong> WheelTara operates entirely inside your
             web browser. Names, lists, and custom entries you type into the wheel are never uploaded
             to or stored on our servers. When you generate a shareable link, your list is compressed
             directly inside the URL.

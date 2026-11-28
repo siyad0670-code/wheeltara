@@ -5,8 +5,8 @@ import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service — SpinWheel',
-  description: 'Terms of Service for using SpinWheel free random picker tools.',
+  title: 'Terms of Service — WheelTara',
+  description: 'Terms of Service for using WheelTara free random picker tools.',
 };
 
 export default async function TermsPage({
@@ -26,7 +26,7 @@ export default async function TermsPage({
 
         <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-700">
           <p>
-            <strong>1. Free Utility Use:</strong> SpinWheel provides free browser-based random
+            <strong>1. Free Utility Use:</strong> WheelTara provides free browser-based random
             decision and classroom picker tools for personal, educational, and commercial event use.
           </p>
           <p>
