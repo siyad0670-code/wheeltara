@@ -21,12 +21,13 @@ import {
 } from 'lucide-react';
 import { SpinWheelCanvas } from './SpinWheelCanvas';
 import { EmbedModal } from './EmbedModal';
-import type { WheelItem } from '@/data/wheels';
+import type { WheelItem, WheelPreset } from '@/data/wheels';
 
 interface WheelWorkspaceProps {
   initialItems: string[];
   locale: string;
   embedOnly?: boolean;
+  presets?: WheelPreset[];
 }
 
 const WHEEL_THEMES: Record<string, { name: string; colors: string[] }> = {
@@ -61,7 +62,7 @@ function buildItems(labels: string[], themeKey: string): WheelItem[] {
 export function WheelWorkspace({
   initialItems,
   locale,
-  embedOnly = false,
+  embedOnly = false,presets
 }: WheelWorkspaceProps) {
   const t = useTranslations('UI');
   const searchParams = useSearchParams();
@@ -272,6 +273,25 @@ export function WheelWorkspace({
 
             {activeTab === 'entries' ? (
               <div>
+                {presets && presets.length > 0 && (
+                  <div className="mb-2.5">
+                    <p className="mb-1.5 text-[11px] font-bold tracking-wide text-slate-400 uppercase">
+                      Quick Presets
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {presets.map((preset) => (
+                        <button
+                          key={preset.label}
+                          type="button"
+                          onClick={() => handleTextChange(preset.items.join('\n'))}
+                          className="cursor-pointer rounded-full border border-orange-200 bg-orange-50 px-2.5 py-1 text-xs font-semibold text-orange-700 transition hover:bg-orange-100 active:scale-95"
+                        >
+                          {preset.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
                 <textarea
                   value={rawText}
                   onChange={(e) => handleTextChange(e.target.value)}
