@@ -1,11 +1,15 @@
 import React from 'react';
 
+const ADSENSE_ENABLED = false;
+
 interface AdSlotProps {
   slotId?: string;
   variant?: 'banner' | 'rectangle';
 }
 
 export function AdSlot({ variant = 'banner' }: AdSlotProps) {
+  if (!ADSENSE_ENABLED) return null;
+
   const heightClass = variant === 'rectangle' ? 'min-h-[250px]' : 'min-h-[90px]';
 
   return (
