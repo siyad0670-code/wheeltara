@@ -214,7 +214,7 @@
         { "q": "Can I remove Q, X, Z?", "a": "Yes, delete any letter from the entries list in seconds." }
       ]
     },
-    "workout-picker": {
+   "workout-picker": {
       "title": "Workout & Exercise Wheel — Random Fitness Spinner",
       "description": "Gamify your home workout by spinning for random exercises.",
       "h1": "Random Workout Picker Wheel",
@@ -223,6 +223,39 @@
       "faqs": [
         { "q": "Can I adjust reps and exercises?", "a": "Yes, customize every slice to match your fitness level." },
         { "q": "Does it work on phone?", "a": "Yes, mobile-friendly with big tap targets." }
+      ]
+    },
+    "spin-the-wheel-game": {
+      "title": "Spin the Wheel Game — Free Online Wheel Spinner",
+      "description": "Play the free Spin the Wheel game online! Customize challenges, dares, or prizes and spin instantly with sound effects and no signup.",
+      "h1": "Spin the Wheel Game",
+      "items": ["Mystery Box", "Double Points", "Tell a Joke", "Bonus Spin", "Skip Turn", "Wild Challenge", "Swap Seats", "Grand Win"],
+      "guide": "Turn any party, classroom warm-up, or livestream into an interactive Spin the Wheel game. Edit slices with your own dares, points, or challenges and enable Sound Effects for arcade-style fun.",
+      "faqs": [
+        { "q": "Can I play this Spin the Wheel game on mobile?", "a": "Yes, the wheel works smoothly on phones, tablets, laptops, and smartboards with zero app download." },
+        { "q": "Can I make my own custom game challenges?", "a": "Yes! Replace any slice in the Entries box and share your custom game link with friends." }
+      ]
+    },
+    "spin-winner-game": {
+      "title": "Spin Winner Game — Random Winner Picker Wheel",
+      "description": "Run a fair Spin Winner game for raffles, contests, and classrooms. Pick random winners with 3D celebration popups and Elimination Mode.",
+      "h1": "Spin Winner Game",
+      "items": ["Player 1", "Player 2", "Player 3", "Player 4", "Player 5", "Player 6", "Player 7", "Player 8"],
+      "guide": "Paste your player or contestant list, enable Elimination Mode to pick 1st, 2nd, and 3rd place winners without repeats, and spin live on screen.",
+      "faqs": [
+        { "q": "How do I pick multiple winners?", "a": "Turn on Elimination Mode and click Remove Winner after each spin so nobody wins twice." },
+        { "q": "Is the winner draw truly random?", "a": "Yes, WheelTara uses browser-side crypto.getRandomValues() for fair, unmanipulated draws." }
+      ]
+    },
+    "spin-wheel-online": {
+      "title": "Spin Wheel Online — Free Custom Wheel Spinner",
+      "description": "Use our fast Spin Wheel online free with no login. Add names, choices, or numbers, spin with sound effects, and share or embed anywhere.",
+      "h1": "Spin Wheel Online",
+      "items": ["Option 1", "Option 2", "Option 3", "Option 4", "Option 5", "Option 6"],
+      "guide": "Everything runs 100% online in your browser with zero downloads or signups. Customize your wheel, view Spin History, and copy an embed code for your blog or Google Sites.",
+      "faqs": [
+        { "q": "Do I need to install an app to spin the wheel online?", "a": "No, WheelTara works directly in Chrome, Safari, Edge, and mobile browsers." },
+        { "q": "Is there a daily limit on spins?", "a": "Never. Spin unlimited times completely free." }
       ]
     }
   }

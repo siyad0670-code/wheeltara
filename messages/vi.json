@@ -215,6 +215,39 @@
         { "q": "Có đổi số lần tập được không?", "a": "Có, tự chỉnh sửa theo sức của bạn." },
         { "q": "Dùng trên điện thoại tiện không?", "a": "Rất tiện với nút QUAY lớn." }
       ]
+    },
+    "spin-the-wheel-game": {
+      "title": "Trò Chơi Vòng Quay May Mắn — Quay Số Trúng Thưởng Miễn Phí",
+      "description": "Chơi trò chơi vòng quay may mắn miễn phí cùng bạn bè, lớp học hoặc livestream. Tự thêm tên, phần thưởng và quay ngay không cần đăng ký.",
+      "h1": "Trò Chơi Vòng Quay May Mắn",
+      "items": ["Thử thách 1", "Quà bí mật", "Quay thêm lần", "Giải Đặc Biệt", "Nhảy một điệu", "Cơ hội tiếp theo", "Nhân đôi điểm", "Bỏ lượt"],
+      "guide": "Nhập tên người chơi hoặc phần thưởng của bạn rồi nhấn QUAY để bắt đầu trò chơi. Có âm thanh vui nhộn và pháo giấy chúc mừng.",
+      "faqs": [
+        { "q": "Chơi trò chơi vòng quay có mất phí không?", "a": "Hoàn toàn miễn phí 100%, không cần tải app hay đăng nhập." },
+        { "q": "Có thể chơi cùng nhiều người không?", "a": "Có, bạn chỉ cần thêm tên tất cả người chơi hoặc chia sẻ link cho bạn bè." }
+      ]
+    },
+    "spin-winner-game": {
+      "title": "Vòng Quay Chọn Người Chiến Thắng — Quay Thưởng Công Bằng",
+      "description": "Chọn người chiến thắng ngẫu nhiên cho minigame, bốc thăm trúng thưởng và sự kiện. Hỗ trợ chế độ loại trừ và hiệu ứng pháo giấy.",
+      "h1": "Vòng Quay Chọn Người Chiến Thắng",
+      "items": ["Người chơi 1", "Người chơi 2", "Người chơi 3", "Người chơi 4", "Người chơi 5", "Người chơi 6"],
+      "guide": "Dán danh sách người tham gia vào ô danh sách, bật Chế độ loại trừ nếu cần chọn nhiều người thắng và nhấn QUAY.",
+      "faqs": [
+        { "q": "Kết quả quay có công bằng tuyệt đối không?", "a": "Có, hệ thống sử dụng bộ tạo số ngẫu nhiên chuẩn của trình duyệt nên mọi người đều có cơ hội như nhau." },
+        { "q": "Làm sao chọn nhiều giải thưởng liên tiếp?", "a": "Hãy bật Chế độ loại trừ để hệ thống tự động xóa người vừa trúng khỏi lượt quay tiếp theo." }
+      ]
+    },
+    "spin-wheel-online": {
+      "title": "Vòng Quay Online Miễn Phí — Tùy Chỉnh Nhanh Không Cần Cài Đặt",
+      "description": "Công cụ vòng quay online chạy mượt trên điện thoại và máy tính. Tự do thêm lựa chọn, chỉnh tỷ lệ, lưu link chia sẻ và nhúng vào web.",
+      "h1": "Vòng Quay Online Miễn Phí",
+      "items": ["Lựa chọn 1", "Lựa chọn 2", "Lựa chọn 3", "Lựa chọn 4", "Lựa chọn 5", "Lựa chọn 6"],
+      "guide": "Tạo vòng quay riêng của bạn ngay trên trình duyệt chỉ trong vài giây. Nhấn Chia sẻ để lưu lại danh sách hoặc lấy mã nhúng.",
+      "faqs": [
+        { "q": "Vòng quay online có dùng được trên điện thoại không?", "a": "Có, giao diện tự động tối ưu cho cả điện thoại, máy tính bảng và máy tính." },
+        { "q": "Dữ liệu danh sách của tôi có được bảo mật không?", "a": "Mọi dữ liệu chỉ chạy trên trình duyệt của bạn và không hề gửi lên máy chủ." }
+      ]
     }
   }
 }

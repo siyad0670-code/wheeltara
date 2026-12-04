@@ -215,6 +215,39 @@
         { "q": "¿Puedo cambiar las repeticiones?", "a": "Sí, edita cada ejercicio a tu nivel." },
         { "q": "¿Funciona en el teléfono?", "a": "Sí, optimizada para pantallas táctiles." }
       ]
+    },
+    "spin-the-wheel-game": {
+      "title": "Juego de Girar la Ruleta — Ruleta Online Gratis",
+      "description": "¡Juega gratis a girar la ruleta online! Personaliza retos, premios o preguntas y gira al instante sin registro.",
+      "h1": "Juego de Girar la Ruleta",
+      "items": ["Caja Misteriosa", "Puntos Dobles", "Cuenta un Chiste", "Giro Extra", "Salta Turno", "Reto Sorpresa", "Cambia Lugar", "Gran Premio"],
+      "guide": "Convierte cualquier fiesta, clase o directo en un juego interactivo. Personaliza las casillas con tus propios retos o puntos y activa los efectos de sonido.",
+      "faqs": [
+        { "q": "¿Puedo jugar en el móvil?", "a": "Sí, funciona perfectamente en móviles, tablets y ordenadores sin descargar nada." },
+        { "q": "¿Puedo poner mis propios retos?", "a": "Sí, edita las opciones y comparte el enlace con tus amigos." }
+      ]
+    },
+    "spin-winner-game": {
+      "title": "Ruleta de Ganadores — Juego para Elegir Ganador",
+      "description": "Elige ganadores al azar en sorteos, concursos y clases con el modo eliminación.",
+      "h1": "Juego Selector de Ganadores",
+      "items": ["Jugador 1", "Jugador 2", "Jugador 3", "Jugador 4", "Jugador 5", "Jugador 6", "Jugador 7", "Jugador 8"],
+      "guide": "Pega tu lista de participantes y activa el Modo Eliminación para sacar varios ganadores sin repetir.",
+      "faqs": [
+        { "q": "¿Cómo elijo varios ganadores?", "a": "Activa Modo Eliminación para quitar a cada ganador tras girar." },
+        { "q": "¿Es justo el sorteo?", "a": "Sí, usa aleatoriedad criptográfica local en tu navegador." }
+      ]
+    },
+    "spin-wheel-online": {
+      "title": "Girar Ruleta Online — Personalizable y Gratis",
+      "description": "Gira una ruleta personalizada online gratis y sin registro. Añade nombres, números o premios.",
+      "h1": "Girar Ruleta Online",
+      "items": ["Opción 1", "Opción 2", "Opción 3", "Opción 4", "Opción 5", "Opción 6"],
+      "guide": "Funciona 100% en tu navegador sin descargas. Revisa el historial de giros o incrusta la ruleta en tu web.",
+      "faqs": [
+        { "q": "¿Necesito instalar algo?", "a": "No, funciona directamente en cualquier navegador." },
+        { "q": "¿Hay límite de giros?", "a": "No, gira todas las veces que quieras gratis." }
+      ]
     }
   }
 }

@@ -215,6 +215,39 @@
         { "q": "Bisa ubah jumlah repetisi?", "a": "Ya, sesuaikan dengan kemampuan Anda." },
         { "q": "Nyaman dipakai di HP?", "a": "Ya, tombol besar dan responsif." }
       ]
+    },
+    "spin-the-wheel-game": {
+      "title": "Game Roda Putar — Spin the Wheel Online Gratis",
+      "description": "Mainkan game roda putar gratis secara online! Atur tantangan, hadiah, atau hukuman lucu tanpa daftar.",
+      "h1": "Game Roda Putar Online",
+      "items": ["Kotak Misteri", "Poin Ganda", "Buat Lelucon", "Putar Lagi", "Lewati Giliran", "Tantangan Acak", "Tukar Kursi", "Hadiah Utama"],
+      "guide": "Ubah acara kumpul teman, kelas, atau live streaming jadi seru dengan game roda putar ini.",
+      "faqs": [
+        { "q": "Bisa dimainkan di HP?", "a": "Ya, lancar di HP, tablet, dan laptop tanpa instal aplikasi." },
+        { "q": "Bisa ganti isi tantangan?", "a": "Bisa, cukup ketik tantangan sendiri di kotak daftar." }
+      ]
+    },
+    "spin-winner-game": {
+      "title": "Roda Undian Pemenang — Pilih Pemenang Acak",
+      "description": "Pilih pemenang undian atau giveaway secara adil dengan mode eliminasi.",
+      "h1": "Game Roda Pemenang",
+      "items": ["Peserta 1", "Peserta 2", "Peserta 3", "Peserta 4", "Peserta 5", "Peserta 6", "Peserta 7", "Peserta 8"],
+      "guide": "Tempel daftar nama peserta dan aktifkan Mode Eliminasi untuk memilih beberapa pemenang tanpa ganda.",
+      "faqs": [
+        { "q": "Bagaimana memilih banyak pemenang?", "a": "Aktifkan Mode Eliminasi agar pemenang dihapus setelah putaran." },
+        { "q": "Apakah benar-benar acak?", "a": "Ya, memakai acakan kriptografi di browser Anda." }
+      ]
+    },
+    "spin-wheel-online": {
+      "title": "Putar Roda Online — Spin Wheel Gratis",
+      "description": "Putar roda acak online gratis tanpa login. Cocok untuk nama, angka, dan keputusan cepat.",
+      "h1": "Putar Roda Online Gratis",
+      "items": ["Pilihan 1", "Pilihan 2", "Pilihan 3", "Pilihan 4", "Pilihan 5", "Pilihan 6"],
+      "guide": "Semua berjalan 100% di browser tanpa perlu daftar akun atau unduh aplikasi.",
+      "faqs": [
+        { "q": "Apakah ada batas putaran?", "a": "Tidak ada, gratis selamanya." },
+        { "q": "Bisa dibagikan ke WhatsApp?", "a": "Ya, klik Bagikan untuk menyalin tautan roda Anda." }
+      ]
     }
   }
 }

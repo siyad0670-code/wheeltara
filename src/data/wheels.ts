@@ -43,6 +43,10 @@ export const WHEELS: WheelConfig[] = [
   { slug: 'chore-wheel', category: 'decision', palette: DEFAULT_PALETTE },
   { slug: 'random-letter-picker', category: 'classroom', palette: DEFAULT_PALETTE },
   { slug: 'workout-picker', category: 'utility', palette: DEFAULT_PALETTE },
+  { slug: 'spin-the-wheel-game', category: 'party', palette: ['#EF4444', '#F59E0B', '#10B981', '#3B82F6', '#8B5CF6', '#EC4899'] },
+  { slug: 'spin-winner-game', category: 'utility', palette: ['#10B981', '#3B82F6', '#F59E0B', '#EF4444', '#8B5CF6', '#14B8A6'] },
+  { slug: 'spin-wheel-online', category: 'utility', palette: ['#F97316', '#3B82F6', '#10B981', '#8B5CF6', '#EF4444', '#F59E0B'] },
+
 ];
 
 export const WHEEL_PRESETS: Record<string, WheelPreset[]> = {
@@ -127,6 +131,19 @@ export const WHEEL_PRESETS: Record<string, WheelPreset[]> = {
     { label: 'Core Focus', items: ['30s Plank', '20 Crunches', '15 Leg Raises', '20 Russian Twists', '30s Mountain Climbers', '20s Side Plank'] },
     { label: 'Desk Break', items: ['Neck Stretch', 'Shoulder Rolls', '10 Desk Push-Ups', 'Walk 2 Mins', '15 Calf Raises', 'Deep Breathing'] },
   ],
+  'spin-the-wheel-game': [
+    { label: 'Party Arcade', items: ['Mystery Box', 'Double Points', 'Tell a Joke', 'Bonus Spin', 'Skip Turn', 'Wild Challenge'] },
+    { label: 'Quick Dare', items: ['Do 10 Jumping Jacks', 'Sing 1 Line', 'Funny Accent', 'Compliment Someone', 'Safe Pass'] },
+  ],
+  'spin-winner-game': [
+    { label: '8 Players', items: ['Player 1', 'Player 2', 'Player 3', 'Player 4', 'Player 5', 'Player 6', 'Player 7', 'Player 8'] },
+    { label: 'Top 3 Podium', items: ['1st Prize', '2nd Prize', '3rd Prize', 'Bonus Gift', 'Try Again'] },
+  ],
+  'spin-wheel-online': [
+    { label: 'Quick 6', items: ['Option 1', 'Option 2', 'Option 3', 'Option 4', 'Option 5', 'Option 6'] },
+    { label: 'Yes / No', items: ['Yes', 'No', 'Yes', 'No'] },
+  ],
+  
 };
 
 export const WHEEL_RELATED: Record<string, string[]> = {
@@ -145,6 +162,10 @@ export const WHEEL_RELATED: Record<string, string[]> = {
   'chore-wheel': ['decision-wheel', 'classroom-name-picker', 'random-team-generator', 'prize-wheel'],
   'random-letter-picker': ['classroom-name-picker', 'random-number-1-10', 'random-team-generator', 'workout-picker'],
   'workout-picker': ['random-team-generator', 'chore-wheel', 'decision-wheel', 'random-number-1-10'],
+  'spin-the-wheel-game': ['truth-or-dare', 'spin-winner-game', 'prize-wheel', 'yes-or-no'],
+  'spin-winner-game': ['giveaway-winner-picker', 'prize-wheel', 'spin-the-wheel-game', 'random-team-generator'],
+  'spin-wheel-online': ['decision-wheel', 'spin-the-wheel-game', 'yes-or-no', 'classroom-name-picker'],
+ 
 };
 
 export const WHEEL_RICH_EN: Record<string, WheelRichContent> = {
@@ -388,4 +409,54 @@ export const WHEEL_RICH_EN: Record<string, WheelRichContent> = {
       { q: 'How do I avoid doing the same exercise twice in a row?', a: 'Turn on Elimination Mode so each completed exercise is removed from the wheel.' },
     ],
   },
+  'spin-the-wheel-game': {
+    useCases: [
+      { title: 'Party & Family Game Nights', body: 'Turn any living room hangout into an instant game show with Mystery Box, Double Points, and Bonus Spin slices.' },
+      { title: 'Classroom Review Games', body: 'Teachers can load quiz rewards or bonus points onto the wheel to keep students engaged during Friday reviews.' },
+      { title: 'Live Stream Challenges', body: 'Streamers on YouTube, Twitch, and Kick use the Spin the Wheel game for viewer-driven challenges and forfeits.' },
+    ],
+    proTips: [
+      'Turn on Sound Effects below the wheel for arcade-style tick and celebration chimes.',
+      'Use Elimination Mode so completed challenges are removed automatically during a multi-round game.',
+    ],
+    faqs: [
+      { q: 'Can I customize the Spin the Wheel game slices?', a: 'Yes! Edit any line in the Entries box or click a 1-click preset chip to load a new game board instantly.' },
+      { q: 'Does the Spin the Wheel game work on phones?', a: 'Yes, it works smoothly in any mobile or desktop browser with zero app download.' },
+      { q: 'Are spins truly random?', a: 'Yes, every spin uses window.crypto.getRandomValues() locally in your browser.' },
+    ],
+  },
+  'spin-winner-game': {
+    useCases: [
+      { title: 'Live Giveaways & Raffles', body: 'Paste contestant names or handles and run a transparent Spin Winner draw on screen for your audience.' },
+      { title: 'Classroom & Event Door Prizes', body: 'Pick 1st, 2nd, and 3rd place winners fairly at school events, workshops, and office parties.' },
+      { title: 'Tournament Bracket Draws', body: 'Seed players or teams randomly in front of everyone without bias.' },
+    ],
+    proTips: [
+      'Keep Elimination Mode checked when picking multiple winners so no participant can be drawn twice.',
+      'Use Fullscreen mode when projecting the draw at a live event or recording a Shorts video.',
+    ],
+    faqs: [
+      { q: 'How do I remove a winner after they win?', a: 'Enable Elimination Mode and click Remove Winner in the celebration popup.' },
+      { q: 'Does WheelTara store participant names?', a: 'Never. All names stay strictly in your browser memory.' },
+      { q: 'Can I view past winners?', a: 'Yes, open the Spin History tab next to Entries to see every winner and timestamp.' },
+    ],
+  },
+  'spin-wheel-online': {
+    useCases: [
+      { title: 'Instant Browser Decisions', body: 'Open Spin Wheel Online on any device, type your options, and get a fair answer in under 5 seconds.' },
+      { title: 'No-Download Office & School Tool', body: 'Works on restricted school Chromebooks and work laptops where installing apps is blocked.' },
+      { title: 'Shareable & Embeddable Wheels', body: 'Generate a shareable link for WhatsApp or embed the wheel onto Notion, WordPress, or Google Sites.' },
+    ],
+    proTips: [
+      'Click Share Wheel after adding your list to bookmark a permanent URL with your choices saved inside.',
+      'Use Shuffle before spinning to randomize the slice order.',
+    ],
+    faqs: [
+      { q: 'Is Spin Wheel Online completely free?', a: 'Yes, 100% free with unlimited spins and zero registration.' },
+      { q: 'Can I use it offline after loading?', a: 'Yes, all spin physics and randomness run locally inside your browser.' },
+      { q: 'Can I embed this wheel on my website?', a: 'Yes, click Embed Widget to copy the responsive iframe code.' },
+    ],
+  },
+  
+  
 };
